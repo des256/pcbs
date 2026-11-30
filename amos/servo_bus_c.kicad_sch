@@ -7918,7 +7918,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -8733,7 +8733,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "883cb2f0-0ab7-4a2e-92ea-25372f66c66d")
 		(property "Reference" "JP1101"
@@ -8904,7 +8904,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10151,7 +10151,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d1f1aca3-5e89-4c3e-ac07-e5242dacb415")
 		(property "Reference" "JP1102"
@@ -10327,7 +10327,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10850,7 +10850,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)

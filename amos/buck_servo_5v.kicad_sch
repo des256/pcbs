@@ -5021,7 +5021,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e83c06e-f2ea-4b3b-8e66-bf31775dfead")
@@ -8589,7 +8589,7 @@
 				)
 			)
 		)
-		(property "Value" "LM5145RGYR"
+		(property "Value" "LM5146RGYR"
 			(at 137.16 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8643,7 +8643,7 @@
 				)
 			)
 		)
-		(property "MPN" "LM5145RGYR"
+		(property "MPN" "LM5146RGYR"
 			(at 137.16 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8654,7 +8654,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C485912"
+		(property "LCSC Part" "C3188679"
 			(at 137.16 120.65 0)
 			(hide yes)
 			(show_name no)

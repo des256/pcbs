@@ -5408,7 +5408,7 @@
 				)
 			)
 		)
-		(property "Value" "LM74700QDBVTQ1"
+		(property "Value" "LM74700QDBVRQ1"
 			(at 143.51 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5462,7 +5462,7 @@
 				)
 			)
 		)
-		(property "MPN" "LM74700QDBVTQ1"
+		(property "MPN" "LM74700QDBVRQ1"
 			(at 143.51 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5473,7 +5473,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2653623"
+		(property "LCSC Part" "C2941042"
 			(at 143.51 96.52 0)
 			(hide yes)
 			(show_name no)

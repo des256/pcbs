@@ -9303,7 +9303,7 @@
 				)
 			)
 		)
-		(property "Value" "LM5145RGYR"
+		(property "Value" "LM5146RGYR"
 			(at 138.43 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9357,7 +9357,7 @@
 				)
 			)
 		)
-		(property "MPN" "LM5145RGYR"
+		(property "MPN" "LM5146RGYR"
 			(at 138.43 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -9368,7 +9368,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C485912"
+		(property "LCSC Part" "C3188679"
 			(at 138.43 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10401,7 +10401,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d42b9090-7687-4fc5-9bd3-0dc93231aa6d")
 		(property "Reference" "JP301"

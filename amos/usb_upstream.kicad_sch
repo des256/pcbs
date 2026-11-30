@@ -5161,7 +5161,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C15849"
+		(property "LCSC Part" "C52923"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -6102,7 +6102,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7831,7 +7831,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)

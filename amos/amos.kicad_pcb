@@ -1217,7 +1217,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2099,7 +2099,7 @@
 				(pins "1" "2" "3")
 			)
 		)
-		(attr through_hole exclude_from_bom)
+		(attr through_hole exclude_from_bom exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -10342,7 +10342,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10684,7 +10684,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10855,7 +10855,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11197,7 +11197,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14218,7 +14218,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C15849"
+		(property "LCSC Part" "C52923"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14840,7 +14840,7 @@
 				)
 			)
 		)
-		(property "Value" "LM5145RGYR"
+		(property "Value" "LM5146RGYR"
 			(at 0 5.75 90)
 			(layer "F.Fab")
 			(uuid "b0590a6a-d08b-43bc-b490-6571840c3adf")
@@ -14873,7 +14873,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C485912"
+		(property "LCSC Part" "C3188679"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14898,7 +14898,7 @@
 				)
 			)
 		)
-		(property "MPN" "LM5145RGYR"
+		(property "MPN" "LM5146RGYR"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15533,7 +15533,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16566,7 +16566,7 @@
 				)
 			)
 		)
-		(property "Value" "LM74700QDBVTQ1"
+		(property "Value" "LM74700QDBVRQ1"
 			(at 0 4.95 0)
 			(layer "F.Fab")
 			(uuid "0adb0a1b-3df7-4c7d-97d2-10babc65b020")
@@ -16599,7 +16599,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2653623"
+		(property "LCSC Part" "C2941042"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16624,7 +16624,7 @@
 				)
 			)
 		)
-		(property "MPN" "LM74700QDBVTQ1"
+		(property "MPN" "LM74700QDBVRQ1"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19617,7 +19617,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19837,7 +19837,7 @@
 				(pins "1" "2" "3")
 			)
 		)
-		(attr through_hole exclude_from_bom)
+		(attr through_hole exclude_from_bom exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -22923,7 +22923,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23569,7 +23569,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28866,7 +28866,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30037,7 +30037,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30761,7 +30761,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33064,7 +33064,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33611,7 +33611,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_bom)
+		(attr through_hole exclude_from_bom exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -36475,7 +36475,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_bom)
+		(attr through_hole exclude_from_bom exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -37033,7 +37033,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37328,7 +37328,7 @@
 				)
 			)
 		)
-		(property "Value" "LM5145RGYR"
+		(property "Value" "LM5146RGYR"
 			(at 0 5.75 90)
 			(layer "F.Fab")
 			(uuid "625969b1-93c9-4b21-a4fb-d3291f8424e2")
@@ -37361,7 +37361,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C485912"
+		(property "LCSC Part" "C3188679"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -37386,7 +37386,7 @@
 				)
 			)
 		)
-		(property "MPN" "LM5145RGYR"
+		(property "MPN" "LM5146RGYR"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39296,7 +39296,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42728,7 +42728,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43740,7 +43740,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45037,7 +45037,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1658"
+		(property "LCSC Part" "C107004"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -46092,7 +46092,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_bom)
+		(attr through_hole exclude_from_bom exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -46323,7 +46323,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -47654,7 +47654,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -47825,7 +47825,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1658"
+		(property "LCSC Part" "C107004"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50500,7 +50500,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -51812,7 +51812,7 @@
 				(pins "1" "2" "3")
 			)
 		)
-		(attr through_hole exclude_from_bom)
+		(attr through_hole exclude_from_bom exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -53929,7 +53929,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -57728,7 +57728,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -57899,7 +57899,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -59122,7 +59122,7 @@
 				(pins "1" "2" "3")
 			)
 		)
-		(attr through_hole exclude_from_bom)
+		(attr through_hole exclude_from_bom exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -61405,7 +61405,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -63889,7 +63889,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_bom allow_soldermask_bridges exclude_from_pos_files)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -64582,7 +64582,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -66048,7 +66048,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -66610,7 +66610,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_bom)
+		(attr through_hole exclude_from_bom exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -66844,7 +66844,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_bom allow_soldermask_bridges exclude_from_pos_files)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -69321,7 +69321,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70247,7 +70247,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -73703,7 +73703,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78060,7 +78060,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84030,7 +84030,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84699,7 +84699,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87224,7 +87224,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87566,7 +87566,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88853,7 +88853,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -89195,7 +89195,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C307331"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
