@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "filename": "usb3.kicad_pro",
+    "version": 3
+  },
+  "schematic": {
+    "top_level_sheets": [
+      {
+        "filename": "usb3.kicad_sch",
+        "name": "usb3",
+        "uuid": "a424c11f-14a3-4baf-b450-f95036769331"
+      }
+    ]
+  }
+}

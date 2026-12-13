@@ -421,7 +421,7 @@
 		(uuid "eb9bb435-e128-4eb1-8f16-e6758f17b872")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../library/easyeda2kicad.3dshapes/USB-C-SMD_TYPE-C-24P-QT.wrl"
+	(model "${PCBS_LIBRARY}/easyeda2kicad.3dshapes/USB-C-SMD_TYPE-C-24P-QT.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

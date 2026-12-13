@@ -23,7 +23,7 @@
 	(fp_line (start -5.10 -5.10) (end 5.10 -5.10) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 5.10 -5.10) (end 5.10 5.10) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 5.10 5.10) (end -5.10 5.10) (layer F.CrtYd) (width 0.05))
-	(model "${KIPRJMOD}/../library/easyeda2kicad.3dshapes/IND-SMD_L10.2-W10.2_7447798720.wrl"
+	(model "${PCBS_LIBRARY}/easyeda2kicad.3dshapes/IND-SMD_L10.2-W10.2_7447798720.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 90))
